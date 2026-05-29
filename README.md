@@ -1,4 +1,4 @@
-# Kerverus Server - Monolithic Modular Boilerplate
+# Kerverus Server - Transactional Service Framework
 
 Este repositorio es un punto de partida para un monolito modular con orientación a arquitectura hexagonal.
 La estructura prioriza módulos independientes en `src/modules`, puertos en `src/ports`, adaptadores limpios en `src/adapters` y pruebas unitarias específicas en `tests/modules`.
